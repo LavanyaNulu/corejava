@@ -28,7 +28,8 @@ class CycleDelivery extends Delivery {
 	void calDelCharges() {
 		double charges = distance * 15;
 
-		System.out.println("Cycle Delivery Charges:");
+		System.out.println("CYCLE RELATED DATA");
+		System.out.println("Cycle Delivery Charges Details");
 		System.out.println("Deliver Id is:" + deliveryId);
 		System.out.println("Partner Name is:" + partnerName);
 		System.out.println("Distance in kilometrs :" + distance);
@@ -49,7 +50,9 @@ class BikeDelivery extends Delivery {
 	@Override
 	void calDelCharges() {
 		double charges = distance * 10;
-		System.out.println("Bike Delivery Charges:");
+		
+		System.out.println("BIKE RELATED DATA");
+		System.out.println("Bike Delivery Charges Details");
 		System.out.println("Deliver Id is:" + deliveryId);
 		System.out.println("Partner Name is:" + partnerName);
 		System.out.println("Distance in kilometrs :" + distance);
@@ -65,6 +68,7 @@ public class TestDelivery {
 
 	public static void main(String[] args) {
 		System.out.println("Main Method Started");
+		System.out.println();
 		CycleDelivery cd = new CycleDelivery(1, "Gayatri", 4);
 		cd.calDelCharges();
 
