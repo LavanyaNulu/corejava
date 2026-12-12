@@ -22,11 +22,11 @@ public class MissingNumberInColection {
 //			}
 //		}
 		
-//		for(int i=0;i<li.size()-1;i++) {
-//			if(li.get(i+1)-li.get(i) != 1) {
-//				System.out.println("Missing number is:" +(li.get(i)+1));
-//			}
-//		}
+		for(int i=0;i<li.size()-1;i++) {
+			if(li.get(i+1)-li.get(i) != 1) {
+				System.out.println("Missing number is:" +(li.get(i)+1));
+			}
+		}
 		
 		
 	}
