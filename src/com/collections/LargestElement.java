@@ -6,7 +6,7 @@ import java.util.Collection;
 public class LargestElement {
 
 	public static void main(String[] args) {
-		Collection<Integer> c = new ArrayList<>();
+		ArrayList<Integer> c = new ArrayList<>();
 		c.add(20);
 		c.add(30);
 		c.add(90);
@@ -14,8 +14,9 @@ public class LargestElement {
 		c.add(70);
 		c.add(80);
 		c.add(10);
+		System.out.println(c);
 
-		int max = Integer.MIN_VALUE;
+		int max = c.get(0);
 
 		for (int num : c) {
 			if (num > max) {
