@@ -11,7 +11,7 @@ public class SecondLargest {
 		int[] arr = new int[n];
 		System.out.println("Enter Array Elements:");
 		for (int i = 0; i < arr.length; i++) {
-			arr[i] = sc.nextInt();
+			arr[i] =  sc.nextInt();
 		}
 		int largest = arr[0];
 		int secondLargest = arr[0];
